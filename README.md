@@ -12,7 +12,7 @@
 ## 빠른 시작
 
 ```bash
-pip install openpyxl pyyaml pandas streamlit
+pip install -r requirements.txt
 
 # 기준일(월요일)을 주고 실행
 python 재고점검.py 2026-03-09
@@ -27,6 +27,8 @@ python 재고점검.py 2026-03-09
 ```bash
 python -m streamlit run 재고점검_앱.py --server.address localhost
 ```
+
+GitHub Codespaces에서 열면 `.devcontainer` 설정에 따라 패키지를 설치하고 앱을 띄운다(포트 8501).
 
 Claude Code에서는 `/재고점검 2026-03-09`로 부를 수 있다. 실행 순서는 [.claude/skills/재고점검/SKILL.md](.claude/skills/재고점검/SKILL.md)에 있다.
 
@@ -86,6 +88,8 @@ Python 3.13, openpyxl 3.1, PyYAML 6.0, pandas 3.1, Streamlit 1.67에서 확인�
 재고기준.yaml                 파일별 컬럼 · 연결 키 · 단위 · 날짜 형식 · 계산 규칙과 근거 · 실행 설정
 재고점검.py                   점검 스크립트 (python 재고점검.py <기준일>)
 재고점검_앱.py                Streamlit 화면 (계산은 재고점검.py에 맡김)
+requirements.txt              필요한 패키지
+.devcontainer/                GitHub Codespaces 설정
 .claude/skills/재고점검/       Claude Code 스킬 /재고점검
 받은파일/<기준일>/             매주 받은 원본 파일 (고치지 않음)
 출력/                         점검표와 영업팀 안내문
